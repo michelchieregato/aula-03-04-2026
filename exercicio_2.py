@@ -1,25 +1,27 @@
 """
-#### Exercício 2 - Filtrando uma lista.
+#### Exercício 1
 
-Receba uma lista de input do usuário.
+Receba um número e calcule o fatorial dele.
 
-Ele digitará como um texto com os números separados por vígula. Para isso, pode-se utilizar o código disponibilizado que
-vai transformar esse texto em lista para você.
+Obs: O fatorial de um número é calculado pela seguinte fórmula "n! = n · (n-1) · (n-2) … 3 · 2 · 1". Ou seja, por exemplo:
 
-Depois imprima uma lista apenas com os números ímpares.
+4! = 4 * 3 * 2 * 1 = 24.
 
-Dica: Crie outra lista e popule ela, a partir da varredura da lista original.
+Exemplo:
 
-Exemplos:
+Digite um número:
+4
 
-----------------------------------
+O fatorial de 4 é 24.
+--------
+Digite um número:
+5
 
-Digite a sua lista (separando os números por vírgula): 1, 2, 3, 4, 5
-Resposta:
-Os números ímpares são [1, 3, 5]
+O fatorial de 5 é 120.
+
+Dica: Para ajudar nesse cálculo, lembre-se das estruturas de repetição. 
+
+Pode-se utilizar o comando "while" ou até o "for" para te ajudar nisso.
+
+Fonte: Curso em vídeo.
 """
-
-# Código para pegar a lista
-lista = [*map(int, input("Digite a sua lista (separando os números por vírgula): ").split(","))]
-
-# Fazer a partir daqui...

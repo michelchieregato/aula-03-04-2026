@@ -1,27 +1,20 @@
 """
 #### Exercício 1
 
-Receba um número e calcule o fatorial dele.
-
-Obs: O fatorial de um número é calculado pela seguinte fórmula "n! = n · (n-1) · (n-2) … 3 · 2 · 1". Ou seja, por exemplo:
-
-4! = 4 * 3 * 2 * 1 = 24.
+Receba um número e calcule a soma de todos os números de 1 até ele.
 
 Exemplo:
 
 Digite um número:
-4
-
-O fatorial de 4 é 24.
---------
-Digite um número:
 5
 
-O fatorial de 5 é 120.
+A soma de 1 até 5 é 15.
+--------
+Digite um número:
+3
 
-Dica: Para ajudar nesse cálculo, lembre-se das estruturas de repetição. 
+A soma de 1 até 3 é 6.
 
-Pode-se utilizar o comando "while" ou até o "for" para te ajudar nisso.
-
-Fonte: Curso em vídeo.
+Dica: Use o comando "for" junto com "range()" para percorrer os números,
+e uma variável para ir acumulando a soma.
 """

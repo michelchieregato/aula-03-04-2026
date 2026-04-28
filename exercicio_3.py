@@ -1,36 +1,25 @@
 """
-#### Exercício 3 - Comparando listas.
+#### Exercício 2 - Filtrando uma lista.
 
-Receba duas listas de input do usuário. Ele digitará como um texto com os números separados por vígula. 
-Para isso, pode-se utilizar o código disponibilizado que vai transformar esse texto em lista para você.
+Receba uma lista de input do usuário.
 
-Eu quero que você me diga qual das listas tem o maior número dentro delas. 
+Ele digitará como um texto com os números separados por vígula. Para isso, pode-se utilizar o código disponibilizado que
+vai transformar esse texto em lista para você.
 
-Se a primeira lista tiver o maior número, imprima: "Primeira".
-Se a segunda lista tiver o maior número, imprima: "Segunda".
-Se ambas tiverem o mesmo número como maior, digite: "Ambas".
+Depois imprima uma lista apenas com os números ímpares.
+
+Dica: Crie outra lista e popule ela, a partir da varredura da lista original.
 
 Exemplos:
 
 ----------------------------------
 
-Digite a sua primeira lista (separando os números por vírgula): 1, 50, 2, 40
-Digite a sua segunda lista (separando os números por vírgula): 0, 2, 99, 1, 1, 3
-
+Digite a sua lista (separando os números por vírgula): 1, 2, 3, 4, 5
 Resposta:
-Segunda
-
-----------------------------------
-
-Digite a sua primeira lista (separando os números por vírgula): 1, 0, 2, 30
-Digite a sua segunda lista (separando os números por vírgula): 9, 9, 9, 30
-
-Resposta:
-Ambas
+Os números ímpares são [1, 3, 5]
 """
 
-# Código para pegar as listas de input
-primeira_lista = [*map(int, input("Digite a sua primeira lista (separando os números por vírgula): ").split(","))]
-segunda_lista = [*map(int, input("Digite a sua segunda lista (separando os números por vírgula): ").split(","))]
+# Código para pegar a lista
+lista = [*map(int, input("Digite a sua lista (separando os números por vírgula): ").split(","))]
 
-# Fazer a partir daqui
+# Fazer a partir daqui...
